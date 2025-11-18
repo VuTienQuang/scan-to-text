@@ -1,0 +1,22 @@
+# Requirements cho module PDF to Text Converter
+
+# OCR và xử lý ảnh
+pytesseract==0.3.10
+opencv-python==4.8.1.78
+Pillow==10.0.1
+pdf2image==1.16.3
+
+# Tạo file Word
+python-docx==0.8.11
+
+# Utilities
+numpy==1.24.3
+pathlib2==2.3.7
+
+# Poppler cho Windows (để pdf2image hoạt động)
+# Cần tải và cài đặt Poppler riêng: https://github.com/oschwartz10612/poppler-windows/releases/
+
+# Tesseract OCR
+# Cần tải và cài đặt Tesseract riêng:
+# Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# Đảm bảo cài language pack tiếng Việt (vie.traineddata)
